@@ -23,7 +23,7 @@
     "@hono/node-server": "^2.1.11",
     "@kage/shared": "workspace:*",
     "hono": "^4.13.19",
-    "ws": "8.23.0"
+    "ws": "8.23.1"
   },
   "devDependencies": {
     "@types/ws": "8.18.2",
